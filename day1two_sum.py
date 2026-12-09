@@ -1,15 +1,13 @@
 #two sum pointer program 
-def two_sum_hashmap(nums: list[int], target: int) -> list[int]:
-    prev_map = {}
+def two_sum(nums, target):
+    seen ={}
     for i, num in enumerate(nums):
-        diff = target - num
-        if diff in prev_map:
-            return [prev_map[diff], i]  # Added square brackets for a list
-        prev_map[num] = i
-    return []  # Fallback if no solution exists
-
-# Test it out!
-print(two_sum_hashmap([3, 2, 4], 6))  # Output: [1, 2]
+        need =target-num
+        if need in seen:
+            return [seen[need],i]
+        seen[num]=i
+    return []
+print(two_sum([1,2,3,7],9))
 
 # first non repeating character
 def non_repeating_character(value):
