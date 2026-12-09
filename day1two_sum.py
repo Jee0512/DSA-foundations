@@ -10,3 +10,15 @@ def two_sum_hashmap(nums: list[int], target: int) -> list[int]:
 
 # Test it out!
 print(two_sum_hashmap([3, 2, 4], 6))  # Output: [1, 2]
+
+# first non repeating character
+def non_repeating_character(value):
+    freq={}
+    for ch in value:
+        freq[ch]=freq.get(value,0)+1
+    for ch in value:
+        if freq[ch]==1:
+            return ch
+            
+    return None
+print(non_repeating_character('jeeev'))
