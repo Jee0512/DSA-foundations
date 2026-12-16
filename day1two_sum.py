@@ -1,4 +1,4 @@
-#two sum pointer program 
+#two sum pointer program using python
 def two_sum(nums, target):
     seen ={}
     for i, num in enumerate(nums):
