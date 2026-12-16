@@ -9,7 +9,7 @@ def two_sum(nums, target):
     return []
 print(two_sum([1,2,3,7],9))
 
-# first non repeating character
+# first non repeating characters
 def non_repeating_character(value):
     freq={}
     for ch in value:
