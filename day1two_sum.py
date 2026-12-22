@@ -16,7 +16,6 @@ def non_repeating_character(value):
         freq[ch]=freq.get(value,0)+1
     for ch in value:
         if freq[ch]==1:
-            return ch
-            
+            return ch 
     return None
 print(non_repeating_character('jeeev'))
