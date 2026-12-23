@@ -19,3 +19,13 @@ def non_repeating_character(value):
             return ch 
     return None
 print(non_repeating_character('jeeev'))
+
+#find maximum value
+
+def min_value(nums:list[int])->int:
+    min_value=nums[0]
+    for num in nums:
+        if num<min_value:
+            min_value=num
+    return min_value
+print(min_value([1,3,5,7,0])) 
